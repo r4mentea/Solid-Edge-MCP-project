@@ -6,7 +6,7 @@ This project tests how reliably the [SolidEdge-MCP server](https://github.com/ty
 - 27 tests: **21 PASS, 2 FAIL, 2 BLOCKED, 2 INCONCLUSIVE**
 - 8 errors: **7 Low, 1 High**.
 - Modelling results were checked against exact geometry (volume, bounding box and face counts), not just tool responses.
-- 1 confirmed high-priority design-work gap: component colour cannot be read through the tested tools.
+- 2 confirmed high-priority design-work gaps: reference component colour cannot be read; tested draft data is insufficient to create a 3D part.
 - No Critical (P0) design-work flaw confirmed.
 
 ## Main findings
