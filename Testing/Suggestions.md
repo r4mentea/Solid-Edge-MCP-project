@@ -8,11 +8,19 @@
 | SG-004 | TC-005 | Report whether the window actually reached the foreground | Avoids misleading success | Proposed |
 | SG-005 | TC-011 | Add a read-only component/body/face colour query | Enables colour matching and verification | Proposed |
 | SG-006 | TC-010 | Add screenshot or viewport capture | Enables visual checks | Proposed |
+| SG-007 | TC-017 | Return element type and coordinates from sketch get_geometry | Allows sketch read-back and verification | Proposed |
+| SG-008 | TC-023, TC-026 | Validate numbers and return a clear reason (negative, zero, too large) | Faster diagnosis for users and AI | Proposed |
+| SG-009 | TC-025 | Add a tool that lists feature names (today only a resource) | Lets tool-only clients find names before patterning or editing | Proposed |
+| SG-010 | TC-023 | Update error messages that name removed tools | Avoids misleading guidance | Proposed |
 
 ## Workarounds
-- **SG-001:** Open a document before running `diagnose_api`.
+- **SG-001:** Open a document before running \`diagnose_api\`.
 - **SG-004:** Click the Solid Edge taskbar icon.
 - **SG-005:** Read the RGB value in Solid Edge and provide it to the AI.
 - **SG-006:** Ask the user to confirm the visual result.
+- **SG-007:** Check the result after the feature with \`query_body\`.
+- **SG-008:** Use positive values and keep a fillet radius at or below half the thinnest dimension.
+- **SG-009:** A wrong feature name returns an error that lists the available features.
+- **SG-010:** Use \`manage_sketch\` with \`action: create\`.
 
 Suggestions are proposals, not implemented fixes. Upstream code changes require separate approval.
