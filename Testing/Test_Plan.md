@@ -27,4 +27,4 @@ Planned operations are not claims of support.
 Use test files or copies. Record the Solid Edge and server versions, tool responses, actual model result and relevant evidence. Preserve existing test IDs. Never treat a success response alone as proof of a correct model.
 
 ## Current next steps
-Continue limit tests (very large values, large pattern counts, zero-size and unclosed sketches, invalid file paths), then sheet metal, assemblies beyond colour, drafting and export. Revisit TC-011 when the reference colour can be read or the user supplies its RGB value.
+Continue limit tests (very large values, large pattern counts, zero-size and unclosed sketches, invalid file paths), then sheet metal, assemblies beyond colour, drafting and export. Revisit TC-011 when the reference colour can be read or the user supplies its RGB value. Retest TC-027 after screenshots are supplied or SG-011 to SG-013 are implemented.
