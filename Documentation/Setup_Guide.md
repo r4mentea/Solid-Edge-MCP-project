@@ -51,5 +51,6 @@ With Solid Edge already running, `manage_connection` using `action: connect` and
 
 ## Notes
 - Use the upstream repository as a separate local clone. Do not modify it without approval.
-- Each MCP call required manual “Allow once” approval in the tested Claude Desktop setup.
+- Early tests used manual “Allow once” approval for each MCP call; later testing used “Always allow” for convenience.
+- Saved test files go in `%USERPROFILE%\GitHub\SE_MCP_Tests`, a separate folder next to (not inside) the upstream clone, so the clone stays unchanged.
 - Keep confidential CAD files and company data within approved systems.
