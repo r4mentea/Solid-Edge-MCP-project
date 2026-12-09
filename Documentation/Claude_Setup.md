@@ -267,59 +267,6 @@ Replace the command path with the full path to uv.exe from Step 6.1. Replace YOU
 
 If you already have other MCP servers configured, do not replace the entire file. Add solidedge inside the existing mcpServers object, with commas where required. Save the file and check the JSON braces, quotation marks and commas.
 
-## 6. Connect the server to Claude Desktop
-
-Claude Desktop needs to know how to start the local MCP server. This is configured in claude_desktop_config.json.
-
-### 6.1 Find the full path to uv.exe
-
-Open PowerShell and enter:
-
-```powershell
-where.exe uv
-```
-
-Copy the path to uv.exe. For example, C:\\Users\\YourWindowsUsername\\.local\\bin\\uv.exe. Your actual path may differ.
-
-### 6.2 Open Claude Desktop's MCP configuration
-
-1. Open Claude Desktop.
-2. Open **Settings**.
-3. Find the desktop app or developer settings for local MCP servers.
-4. Select **Edit Config**.
-5. Open claude_desktop_config.json in a text editor.
-
-The exact menu wording and configuration folder can differ between versions.
-
-### 6.3 Add the Solid Edge server configuration
-
-Add this entry inside the mcpServers object:
-
-```json
-{
-  "mcpServers": {
-    "solidedge": {
-      "command": "C:/Users/YOUR_NAME/.local/bin/uv.exe",
-      "args": [
-        "--directory",
-        "C:/Users/YOUR_NAME/GitHub/SolidEdge-MCP",
-        "run",
-        "solidedge-mcp"
-      ],
-      "env": {
-        "SOLIDEDGE_MCP_LOG_LEVEL": "WARNING"
-      }
-    }
-  }
-}
-```
-
-Replace the command path with the full path to uv.exe from Step 6.1. Replace YOUR_NAME with your Windows username. Use forward slashes in JSON paths.
-
-If you already have other MCP servers configured, do not replace the entire file. Add solidedge inside the existing mcpServers object, with commas where required. Save the file and check the JSON braces, quotation marks and commas.
-
-
-
 ## 7. Restart Claude Desktop and check the connection
 
 1. Save the configuration file.
