@@ -239,7 +239,7 @@ Copy the path to uv.exe. For example, C:\\Users\\YourWindowsUsername\\.local\\bi
 5. If you cannot find **Edit Config**, open the configuration file directly in Notepad or VS Code:
 
 ```text
-%APPDATA%\\Claude\\claude_desktop_config.json
+%APPDATA%\Claude\claude_desktop_config.json
 ```
 
 If the file does not exist, create it. This is the standard Windows configuration location.
