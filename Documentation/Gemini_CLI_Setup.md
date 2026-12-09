@@ -321,6 +321,20 @@ gemini
 4. Press Enter.
 5. Check that solidedge appears and its tools are listed.
 
+If the server appears as disconnected, check whether Gemini CLI considers your current working folder trusted. Gemini CLI only starts local STDIO servers from trusted folders. Only trust a folder if you have reviewed its contents and are comfortable running its code. In the Gemini CLI session, use:
+
+```text
+/mcp
+```
+
+You can also exit Gemini CLI and check the configured server from PowerShell:
+
+```powershell
+gemini mcp list
+```
+
+If needed, navigate to the folder you intend to work in, review its contents, and use `gemini trust` to trust that folder. Do not trust folders containing code you do not trust.
+
 A restart is important because the LLM application needs to reload its MCP configuration and launch the local server.
 
 ## 8. Test the connection with Solid Edge
@@ -355,7 +369,7 @@ Inspect Solid Edge after every CAD action. A successful tool response does not a
 | uv is not recognised | Reopen PowerShell and check uv's installation directory and PATH. |
 | code is not recognised | Open VS Code from the Windows Start menu. The command is not required. |
 | uv sync --all-extras fails | Check Python, internet access and whether package downloads are restricted. |
-| MCP server is not listed | Check the configuration syntax, uv path and repository folder path. Restart the LLM application. |
+| MCP server is not listed or shows disconnected | Check the configuration syntax, uv path and repository folder path. Check the current folder trust status with `gemini mcp list`; only trust folders whose contents you have reviewed. |
 | Server fails to start | Run the manual server command in Step 6 and read the error message. |
 | Solid Edge only flashes in the taskbar | The connection may have succeeded. Click Solid Edge in the taskbar. |
 | COM or connection errors | Open Solid Edge manually, confirm it is licensed and retry. |
