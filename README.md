@@ -2,6 +2,10 @@
 
 This project tests how reliably the [SolidEdge-MCP server](https://github.com/tylerwagler/SolidEdge-MCP) can perform CAD work in Siemens Solid Edge.
 
+## Getting started
+- **[Beginner setup guide](Documentation/Setup_Guide.md)** — the repository's detailed, step-by-step guide for installing and connecting the local MCP server.
+- [MCP architecture](Documentation/MCP_Architecture.md) — short overview of how the connection works.
+
 ## Current status
 - 27 tests: **21 PASS, 2 FAIL, 2 BLOCKED, 2 INCONCLUSIVE**
 - 8 errors: **7 Low, 1 High**.
