@@ -234,11 +234,15 @@ Copy the path to uv.exe. For example, C:\\Users\\YourWindowsUsername\\.local\\bi
 
 1. Open Claude Desktop.
 2. Open **Settings**.
-3. Find the desktop app or developer settings for local MCP servers.
-4. Select **Edit Config**.
-5. Open claude_desktop_config.json in a text editor.
+3. In the older settings layout, select **Developer**, then choose **Edit Config**.
+4. If your version uses the newer layout, check **Settings → Desktop app → Manage** beside Extensions for local MCP server management. The labels can vary by version.
+5. If you cannot find **Edit Config**, open the configuration file directly in Notepad or VS Code:
 
-The exact menu wording and configuration folder can differ between versions.
+```text
+%APPDATA%\\Claude\\claude_desktop_config.json
+```
+
+If the file does not exist, create it. This is the standard Windows configuration location.
 
 ### 6.3 Add the Solid Edge server configuration
 
